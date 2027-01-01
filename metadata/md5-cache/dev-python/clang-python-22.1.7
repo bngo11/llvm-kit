@@ -1,0 +1,15 @@
+DEFINED_PHASES=install prepare test unpack
+DEPEND=>=sys-devel/clang-22.1.7:* !sys-devel/llvm:0[clang(-),python(-)] !sys-devel/clang:0[python(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+DESCRIPTION=Python bindings for sys-devel/clang
+EAPI=7
+HOMEPAGE=https://llvm.org/
+IUSE=test python_targets_python3_14 python_targets_python3_12
+KEYWORDS=next
+LICENSE=Apache-2.0-with-LLVM-exceptions UoI-NCSA
+RDEPEND=>=sys-devel/clang-22.1.7:* !sys-devel/llvm:0[clang(-),python(-)] !sys-devel/clang:0[python(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/llvm/llvm-project/releases/download/llvmorg-22.1.7/llvm-project-22.1.7.src.tar.xz
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	llvm.org	6b3388cb3e749d5242be8a1083fa7033	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=1e3d3e1397fc67d3a89bdd0ecd7a2926
