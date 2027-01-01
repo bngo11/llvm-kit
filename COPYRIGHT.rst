@@ -1,7 +1,7 @@
 Licensing
 =========
 
-This file documents the licensing information for llvm-kit next.
+This file documents the licensing information for llvm-kit q1_2027.
 
 The contents of this kit are free software; you can redistribute and/or modify
 it under the the terms of GNU General Public License version 2 as published by
@@ -33,7 +33,7 @@ in `kit-fixups`_ as well as `metatools`_ itself.
 Copyright
 =========
 
-| Copyright 2008-2026 Funtoo Solutions, Inc.
-| Copyright 1999-2026 Gentoo Foundation, Gentoo Authors, and
+| Copyright 2008-2027 Funtoo Solutions, Inc.
+| Copyright 1999-2027 Gentoo Foundation, Gentoo Authors, and
 | many independent contributors/authors as documented in the source code commit history.
-| Copyright 2017-2026 Sony Interactive Entertainment, Inc.
+| Copyright 2017-2027 Sony Interactive Entertainment, Inc.
